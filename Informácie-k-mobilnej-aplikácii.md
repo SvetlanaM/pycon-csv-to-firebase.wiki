@@ -11,3 +11,5 @@ https://pycon-630b8.firebaseio.com/
 - po kliknutí na twitter v z detailu talku bude doplnení ešte mention na twitter speakera (dostupný z databázy)
 - v sekcii social feed by mal byť twitter timeline, ktorý zrupuje všetky mentions @pyconcz a mentions twitter účtu speakera
 - ak by sme mali čas, rada by som dáta cachovala aby boli dostupné aj offline, síce tam wifi bude, ale keď sa na ňu všetci pripoja, nie je to bohviečo
+- zobraziť prednášky po načítaní , dovtedy loading
+- písmo je základné Roboto Regular, Roboto Bold
